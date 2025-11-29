@@ -32,8 +32,8 @@ function moveTaskDown(index){
             <h1>To-Do-List</h1>
 
             <div>
-                <input type="text" placeholder="Enter a task..." value={newtask} onChange={handleInputChange}></input>
-                <button classname="add-btn" onClick={addTask}>Add</button>
+                <input type="text" placeholder="Enter a task..." value={newTask} onChange={handleInputChange}></input>
+                <button className="add-btn" onClick={addTask}>Add</button>
             </div>
 
             <ol>
