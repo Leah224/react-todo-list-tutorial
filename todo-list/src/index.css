@@ -28,33 +28,22 @@ button{
 
 }
 
-.add-button{
-  background-color: hsl(125, 47%, 54%);
+.add-btn { background-color: hsl(125,47%,54%); }
+.add-btn:hover { background-color: hsl(125,47%,44%); }
+
+.delete-btn { background-color: hsl(10,90%,50%); }
+.delete-btn:hover { background-color: hsl(10,90%,40%); }
+
+.move-btn-up,
+.move-btn-down {
+  background-color: hsl(207,90%,64%);
 }
 
-
-.add-button:hover{
-  background-color: hsl(125, 47%, 44%);
+.move-btn-up:hover,
+.move-btn-down:hover {
+  background-color: hsl(207,90%,54%);
 }
 
-
-.delete-button{
-  background-color: hsl(10, 90%, 50%);
-}
-
-
-.delete-button:hover{
-  background-color: hsl(10, 90%, 40%);
-}
-
-.move-button{
-  background-color: hsl(207, 90%, 64%);
-}
-
-
-.move-button:hover{
-  background-color: hsl(207, 90%, 54%);
-}
 
 input[type="text"]{
   font-size: 1.6rem;
